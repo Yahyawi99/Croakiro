@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://didbhq33mqu5"]
+
+[ext_resource type="Script" uid="uid://ym2ycip6m02c" path="res://scripts/player/player.gd" id="1_2x7fr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2x7fr"]
+size = Vector2(500, 50)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_swvrr"]
+radius = 20.0
+height = 60.0
+
+[node name="TetsLevel" type="Node2D" unique_id=563278424]
+
+[node name="Floor" type="StaticBody2D" parent="." unique_id=407248572]
+position = Vector2(1278, 778)
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor" unique_id=1649661475]
+position = Vector2(250, -300)
+shape = SubResource("RectangleShape2D_2x7fr")
+
+[node name="ColorRect" type="ColorRect" parent="Floor" unique_id=2040277788]
+custom_minimum_size = Vector2(500, 50)
+offset_top = -325.0
+offset_right = 500.0
+offset_bottom = -275.0
+color = Color(0.8172371, 0.4227959, 0.6353292, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="player" type="CharacterBody2D" parent="." unique_id=1123736207]
+position = Vector2(1500, 253)
+script = ExtResource("1_2x7fr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="player" unique_id=1203125721]
+position = Vector2(0, -30)
+shape = SubResource("CapsuleShape2D_swvrr")
+
+[node name="ColorRect" type="ColorRect" parent="player" unique_id=2044068601]
+custom_minimum_size = Vector2(40, 60)
+offset_left = -20.0
+offset_top = -60.0
+offset_right = 20.0
+color = Color(0, 1, 0, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="Floor2" type="StaticBody2D" parent="." unique_id=523240621]
+position = Vector2(1278, 778)
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor2" unique_id=1664926966]
+position = Vector2(-750, -500)
+shape = SubResource("RectangleShape2D_2x7fr")
+
+[node name="ColorRect" type="ColorRect" parent="Floor2" unique_id=1427228597]
+custom_minimum_size = Vector2(500, 50)
+offset_left = -1000.0
+offset_top = -525.0
+offset_right = -500.0
+offset_bottom = -475.0
+color = Color(0.8172371, 0.4227959, 0.6353292, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="Floor3" type="StaticBody2D" parent="." unique_id=1260410585]
+position = Vector2(1278, 778)
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor3" unique_id=181042124]
+position = Vector2(-750, -100)
+shape = SubResource("RectangleShape2D_2x7fr")
+
+[node name="ColorRect" type="ColorRect" parent="Floor3" unique_id=1408582327]
+custom_minimum_size = Vector2(500, 50)
+offset_left = -1000.0
+offset_top = -125.0
+offset_right = -500.0
+offset_bottom = -75.0
+color = Color(0.8172371, 0.4227959, 0.6353292, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="Floor4" type="StaticBody2D" parent="." unique_id=1728443410]
+position = Vector2(1278, 778)
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor4" unique_id=1546618877]
+position = Vector2(250, 125)
+shape = SubResource("RectangleShape2D_2x7fr")
+
+[node name="ColorRect" type="ColorRect" parent="Floor4" unique_id=1010030355]
+custom_minimum_size = Vector2(500, 50)
+offset_top = 100.0
+offset_right = 500.0
+offset_bottom = 150.0
+color = Color(0.8172371, 0.4227959, 0.6353292, 1)
+metadata/_edit_use_anchors_ = true
